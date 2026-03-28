@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark: #0a0a0a;
+  --color-light: #f5f5f1;
+  --color-accent: #ff3333; /* For brutalist subtle pops of color */
+
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Oswald', 'Anton', sans-serif;
+}
+
+@layer base {
+  body {
+    -webkit-font-smoothing: antialiased;
+    background-color: var(--color-dark);
+    color: var(--color-light);
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    font-family: var(--font-sans);
+  }
+
+  /* Locomotive Scroll core styles */
+  html.lenis, html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  .lenis.lenis-smooth [data-scroll-container] {
+    will-change: transform;
+  }
+
+  .lenis.lenis-scrolling iframe {
+    pointer-events: none;
+  }
+
+  ::selection {
+    background-color: var(--color-light);
+    color: var(--color-dark);
+  }
+}
+
+/* Hide default scrollbar entirely for the true masterpiece aesthetic */
+::-webkit-scrollbar {
+  display: none;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.text-outline {
+  -webkit-text-stroke: 1px var(--color-light);
+  color: transparent;
+}
+
+/* Organic Morphing Animation */
+@keyframes morph {
+  0% {
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+  }
+  50% {
+    border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%;
+  }
+  100% {
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+  }
+}
+
+.animate-morph {
+  animation: morph 8s ease-in-out infinite;
+}
+
+.animate-morph-slow {
+  animation: morph 12s ease-in-out infinite reverse;
+}

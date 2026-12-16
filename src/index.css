@@ -3,10 +3,11 @@
 @theme {
   --color-dark: #0a0a0a;
   --color-light: #f5f5f1;
-  --color-accent: #ff3333; /* For brutalist subtle pops of color */
+  --color-accent: #ff3333;
 
-  --font-sans: 'Inter', sans-serif;
-  --font-display: 'Oswald', 'Anton', sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Oswald", "Anton", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
 @layer base {
@@ -20,8 +21,8 @@
     font-family: var(--font-sans);
   }
 
-  /* Locomotive Scroll core styles */
-  html.lenis, html.lenis body {
+  html.lenis,
+  html.lenis body {
     height: auto;
   }
 
@@ -43,7 +44,6 @@
   }
 }
 
-/* Hide default scrollbar entirely for the true masterpiece aesthetic */
 ::-webkit-scrollbar {
   display: none;
 }
@@ -57,7 +57,6 @@
   color: transparent;
 }
 
-/* Organic Morphing Animation */
 @keyframes morph {
   0% {
     border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;

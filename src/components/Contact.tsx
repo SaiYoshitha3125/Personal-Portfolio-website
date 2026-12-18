@@ -10,7 +10,7 @@ const Contact: React.FC = () => {
     >
       <div className="pt-28 pb-16 px-6 md:px-8 max-w-7xl mx-auto flex flex-col justify-between min-h-[70vh]">
         <div className="flex gap-4 mb-20 uppercase text-sm tracking-[0.2em] opacity-50">
-          <span>05</span>
+          <span>06</span>
           <span className="w-8 h-[1px] bg-light mt-2.5" />
           <span>Initiate</span>
         </div>
@@ -27,12 +27,12 @@ const Contact: React.FC = () => {
             LET&apos;S TALK.
           </motion.a>
 
-          <p className="font-mono text-xs md:text-sm text-white/60">
-            {PROFILE.email} — Design • Develop • Deliver
+          <p className="font-mono text-xs md:text-sm text-white/65">
+            {PROFILE.email} • {PROFILE.phone} • {PROFILE.location}
           </p>
 
           <div className="w-full flex flex-col md:flex-row justify-between items-start md:items-end mt-20 pt-8 border-t border-white/10 uppercase text-xs tracking-[0.2em] opacity-70">
-            <p>© 2026 YOSHITHA SAI</p>
+            <p>© 2026 {PROFILE.name}</p>
             <div className="flex flex-wrap gap-4 md:gap-8 mt-6 md:mt-0">
               <a
                 href={PROFILE.linkedinUrl}

@@ -1,8 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X } from 'lucide-react';
+import { Command, Menu, X } from 'lucide-react';
 
-const Navbar: React.FC = () => {
+interface NavbarProps {
+  onOpenCommandPalette: () => void;
+}
+
+const Navbar: React.FC<NavbarProps> = ({ onOpenCommandPalette }) => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
@@ -20,7 +24,7 @@ const Navbar: React.FC = () => {
 
   const navLinks = [
     { name: 'Information', href: '#about' },
-    { name: 'Skills', href: '#skills' },
+    { name: 'Capabilities', href: '#skills' },
     { name: 'Projects', href: '#projects' },
     { name: 'Archive (23)', href: '#archive' },
     { name: 'Experience', href: '#experience' },
@@ -32,7 +36,7 @@ const Navbar: React.FC = () => {
       <nav
         className={`fixed top-0 left-0 w-full flex justify-between items-center z-50 uppercase text-[10px] md:text-[11px] lg:text-xs font-bold tracking-[0.2em] pointer-events-none transition-all duration-500 ease-out ${
           isScrolled || isMobileMenuOpen
-            ? 'py-4 md:py-6 px-6 md:px-8 bg-dark/75 backdrop-blur-md shadow-lg text-white border-b border-white/5'
+            ? 'py-4 md:py-5 px-6 md:px-8 bg-[#09090c]/80 backdrop-blur-xl shadow-[0_10px_40px_rgba(0,0,0,0.65)] text-white border-b border-white/10'
             : 'p-6 md:p-8 text-light mix-blend-difference'
         }`}
       >
@@ -61,7 +65,7 @@ const Navbar: React.FC = () => {
           initial={{ y: -40, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           transition={{ duration: 0.9, ease: [0.76, 0, 0.24, 1], delay: 1.5 }}
-          className="hidden md:flex gap-7 pointer-events-auto"
+          className="hidden md:flex items-center gap-6 pointer-events-auto"
         >
           {navLinks.map((link) => (
             <a
@@ -72,19 +76,39 @@ const Navbar: React.FC = () => {
               {link.name}
             </a>
           ))}
+
+          <button
+            type="button"
+            onClick={onOpenCommandPalette}
+            aria-label="Open command palette"
+            className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md border border-white/20 bg-white/[0.06] hover:border-accent hover:text-white text-[10px] font-mono tracking-wider transition-colors cursor-pointer"
+          >
+            <Command className="w-3 h-3" />
+            <span>K</span>
+          </button>
         </motion.div>
 
-        <motion.button
-          type="button"
-          aria-label="Toggle mobile menu"
-          initial={{ y: -40, opacity: 0 }}
-          animate={{ y: 0, opacity: 1 }}
-          transition={{ duration: 0.9, ease: [0.76, 0, 0.24, 1], delay: 1.5 }}
-          className="md:hidden pointer-events-auto z-50 cursor-pointer"
-          onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-        >
-          {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
-        </motion.button>
+        <div className="md:hidden flex items-center gap-3 pointer-events-auto z-50">
+          <button
+            type="button"
+            onClick={onOpenCommandPalette}
+            aria-label="Open command palette"
+            className="p-1.5 rounded border border-white/20 bg-white/5"
+          >
+            <Command className="w-4 h-4" />
+          </button>
+          <motion.button
+            type="button"
+            aria-label="Toggle mobile menu"
+            initial={{ y: -40, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            transition={{ duration: 0.9, ease: [0.76, 0, 0.24, 1], delay: 1.5 }}
+            className="cursor-pointer"
+            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+          >
+            {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
+          </motion.button>
+        </div>
       </nav>
 
       <AnimatePresence>

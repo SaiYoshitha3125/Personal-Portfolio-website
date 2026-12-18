@@ -80,7 +80,7 @@ const Projects: React.FC<ProjectsProps> = ({
             {FLAGSHIP_PROJECTS.map((project) => (
               <div
                 key={project.id}
-                className="group relative h-[64vh] w-[82vw] md:w-[46vw] lg:w-[40vw] flex-shrink-0 overflow-hidden bg-[#060608] border border-white/10 hover:border-white/30 transition-colors"
+                className="group relative h-[64vh] w-[82vw] md:w-[46vw] lg:w-[40vw] flex-shrink-0 overflow-hidden rounded-xl glossy-panel glossy-panel-hover"
               >
                 {/* Atmospheric Ambient Art Background */}
                 <div
@@ -266,7 +266,7 @@ const Projects: React.FC<ProjectsProps> = ({
               {filteredRepos.map((repo) => (
                 <div
                   key={repo.name}
-                  className="group p-6 rounded-2xl bg-[#111113] border border-white/10 hover:border-purple-500/40 transition-all flex flex-col justify-between shadow-xl"
+                  className="group p-6 rounded-xl glossy-panel glossy-panel-hover flex flex-col justify-between"
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2 mb-3">

@@ -205,7 +205,7 @@ const Skills: React.FC<SkillsProps> = ({ activeSkillFilter, onSelectSkillFilter 
             </h2>
             <p className="mt-3 text-sm text-white/60 max-w-2xl font-sans">
               Interactive engineering matrix mapped directly to all{' '}
-              <span className="text-white font-medium">23 GitHub repositories</span>.
+              <span className="text-white font-medium">25 GitHub repositories</span>.
               Select any capability chip to inspect its live repository footprint.
             </p>
           </div>

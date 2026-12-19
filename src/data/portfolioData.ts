@@ -22,7 +22,7 @@ export interface FlagshipProject {
   stack: string[];
   repoUrl: string;
   liveUrl?: string;
-  visualType: 'lustre' | 'interview' | 'retail' | 'medicare' | 'speakify' | 'campushire' | 'ticketing';
+  visualType: 'lustre' | 'interview' | 'retail' | 'medicare' | 'speakify' | 'campushire' | 'ticketing' | 'chorona';
 }
 
 export interface RepoItem {
@@ -64,7 +64,7 @@ export const PROFILE = {
   avatarUrl: '/avatar.jpg',
   avatarFallback: 'https://avatars.githubusercontent.com/u/152909607?v=4',
   overviewBio:
-    'I am a full-stack developer crafting real-world software where "Design meets Logic." Across 23 public repositories, I architect end-to-end systems spanning high-concurrency ticketing engines, real-time Three.js 3D stages, adaptive FastAPI + ML assessment platforms, YOLOv8 computer vision pipelines, offline-first PWAs, and Flutter mobile apps.',
+    'I am a full-stack developer crafting real-world software where "Design meets Logic." Across 25 public repositories, I architect end-to-end systems spanning local-first video & photo studios, high-concurrency ticketing engines, real-time Three.js 3D stages, adaptive FastAPI + ML assessment platforms, YOLOv8 computer vision pipelines, and Flutter mobile apps.',
   engineeringBio:
     'My work pairs clean UI choreography with production systems engineering—Redis Lua + PostgreSQL row-locked concurrency, JWT-secured FastAPI & Django REST backends, Next.js & React 19 interfaces, Dexie IndexedDB local-first storage, Dockerized deployments, and automated Vitest, Pytest, Playwright, and k6 load verification.',
   experience: [
@@ -92,8 +92,8 @@ export const PROFILE = {
     'Docker & Cloud Systems',
   ],
   stats: [
-    { label: 'PUBLIC REPOSITORIES', value: '23' },
-    { label: 'LIVE DEPLOYMENTS', value: '05' },
+    { label: 'PUBLIC REPOSITORIES', value: '25' },
+    { label: 'LIVE DEPLOYMENTS', value: '13' },
     { label: 'CORE ECOSYSTEMS', value: '07+' },
     { label: 'FOCUS', value: 'FULL-STACK + AI' },
   ],
@@ -142,6 +142,7 @@ export const FLAGSHIP_PROJECTS: FlagshipProject[] = [
     ],
     stack: ['React', 'TypeScript', 'Three.js', 'WebGL', 'GLSL', 'Draco', 'Vite'],
     repoUrl: 'https://github.com/SaiYoshitha3125/Lustre-3dDetailing',
+    liveUrl: 'https://lustre-3d-detailing.vercel.app',
     visualType: 'lustre',
   },
   {
@@ -170,6 +171,7 @@ export const FLAGSHIP_PROJECTS: FlagshipProject[] = [
     ],
     stack: ['Python', 'FastAPI', 'SQLModel', 'React', 'Monaco Editor', 'scikit-learn', 'Recharts', 'ReportLab'],
     repoUrl: 'https://github.com/SaiYoshitha3125/Interview_simulator',
+    liveUrl: 'https://interview-simulator-tau-liart.vercel.app',
     visualType: 'interview',
   },
   {
@@ -312,11 +314,66 @@ export const FLAGSHIP_PROJECTS: FlagshipProject[] = [
     ],
     stack: ['Next.js', 'TypeScript', 'Fastify', 'Redis', 'PostgreSQL', 'PgBouncer', 'Stripe', 'Prometheus', 'Docker', 'k6'],
     repoUrl: 'https://github.com/SaiYoshitha3125/EventTicketBookingPlatform',
+    liveUrl: 'https://event-ticket-booking-platform-three.vercel.app',
     visualType: 'ticketing',
+  },
+  {
+    id: 'chorona',
+    index: '08',
+    title: 'CHORONA — LOCAL VIDEO STUDIO',
+    subtitle: 'REACT 19 + KONVA + MP4/WEBM MUXER + MEDIAPIPE + YJS VIDEO EDITOR',
+    repoName: 'Chorona',
+    category: 'Mobile & PWA',
+    accentColor: '#D66853',
+    surfaceMode: 'dark',
+    year: '2026',
+    role: 'Creative Systems & WebAssembly Engineer',
+    summary:
+      '100% free, open-source, local-first web and Android video editor running directly on your device. Combines multi-track Konva canvas compositing, client-side MP4/WebM/GIF muxing, Hugging Face Transformers & MediaPipe vision effects, Yjs CRDT collaboration, and native Capacitor Android export.',
+    architectureHighlights: [
+      'Client-side video timeline & compositing built with Konva, Lottie, mp4-muxer, webm-muxer & gifenc',
+      'On-device AI effects powered by @huggingface/transformers and @mediapipe/tasks-vision',
+      'Offline-first IndexedDB persistence via Dexie + Zustand and Yjs real-time collaborative state',
+      'Capacitor 9 Android native build with custom ChoronaExportPlugin.java, Vitest & Playwright E2E',
+    ],
+    metrics: [
+      { label: 'RUNTIME', value: '100% LOCAL' },
+      { label: 'EXPORT', value: 'MP4 / WEBM / GIF' },
+      { label: 'STATUS', value: 'LIVE VERCEL' },
+    ],
+    stack: ['React', 'TypeScript', 'Konva', 'MediaPipe', 'Yjs', 'Dexie', 'Capacitor', 'Playwright'],
+    repoUrl: 'https://github.com/SaiYoshitha3125/Chorona',
+    liveUrl: 'https://chorona-beige.vercel.app',
+    visualType: 'chorona',
   },
 ];
 
 export const ALL_REPOSITORIES: RepoItem[] = [
+  {
+    name: 'Chorona',
+    title: 'Chorona — Local-First Video Editor',
+    category: 'Mobile & PWA',
+    language: 'TypeScript',
+    stack: ['React', 'TypeScript', 'Konva', 'MediaPipe', 'Yjs', 'Dexie', 'Capacitor'],
+    description: '100% free, open-source, local-first web & Android video editor with on-device MP4/WebM muxing, AI effects & CRDT sync.',
+    highlights: 'Custom Android ChoronaExportPlugin, Hugging Face Transformers & Playwright E2E.',
+    repoUrl: 'https://github.com/SaiYoshitha3125/Chorona',
+    liveUrl: 'https://chorona-beige.vercel.app',
+    updatedAt: 'Dec 2026',
+    featuredIndex: '08',
+  },
+  {
+    name: 'AirForm',
+    title: 'HYDRAFORM — 3D Product Showcase',
+    category: '3D & Motion',
+    language: 'JavaScript',
+    stack: ['Three.js', 'JavaScript', 'Vite', 'WebGL'],
+    description: 'Interactive Three.js industrial product showcase for the HYDRAFORM brushed-aluminum vessel with studio lighting & 3D cutaway.',
+    highlights: 'Custom Three.js bottleScene, studio artwork & accessible reduced-motion support.',
+    repoUrl: 'https://github.com/SaiYoshitha3125/AirForm',
+    liveUrl: 'https://airform-chi.vercel.app',
+    updatedAt: 'Dec 2026',
+  },
   {
     name: 'EventTicketBookingPlatform',
     title: 'High-Concurrency Event Ticketing Engine',
@@ -324,8 +381,9 @@ export const ALL_REPOSITORIES: RepoItem[] = [
     language: 'TypeScript',
     stack: ['Next.js', 'TypeScript', 'Fastify', 'Redis', 'PostgreSQL', 'Docker', 'Stripe', 'k6'],
     description: 'Event ticketing & seat reservation platform built for 10,000+ concurrent buyers with Virtual Waiting Room, SSE SVG venue map & Stripe checkout.',
-    highlights: 'Redis Lua + PG16 FOR UPDATE two-layer locking, 5s reaper & k6 load tests.',
+    highlights: 'Redis Lua + PG16 FOR UPDATE two-layer locking, 5s reaper & 1,000-VU k6 load tests.',
     repoUrl: 'https://github.com/SaiYoshitha3125/EventTicketBookingPlatform',
+    liveUrl: 'https://event-ticket-booking-platform-three.vercel.app',
     updatedAt: 'Dec 2026',
     featuredIndex: '07',
   },
@@ -336,8 +394,9 @@ export const ALL_REPOSITORIES: RepoItem[] = [
     language: 'TypeScript',
     stack: ['React', 'TypeScript', 'Three.js', 'Vite'],
     description: 'Real-time 3D automotive detailing studio with scroll-led camera choreography, HDR reflections & wrap studio.',
-    highlights: 'Planar Reflector floor, 4-stage material sweep & cyclorama dome.',
+    highlights: 'Custom GLSL shaders, planar Reflector floor & WCAG/ARIA booking modal.',
     repoUrl: 'https://github.com/SaiYoshitha3125/Lustre-3dDetailing',
+    liveUrl: 'https://lustre-3d-detailing.vercel.app',
     updatedAt: 'Dec 2026',
     featuredIndex: '01',
   },
@@ -350,6 +409,7 @@ export const ALL_REPOSITORIES: RepoItem[] = [
     description: 'Full-stack adaptive coding assessment platform with offline Monaco IDE, AST scoring & mentor booking.',
     highlights: 'Hidden test runner, real SQLite SQL execution & ReportLab PDF reports.',
     repoUrl: 'https://github.com/SaiYoshitha3125/Interview_simulator',
+    liveUrl: 'https://interview-simulator-tau-liart.vercel.app',
     updatedAt: 'Dec 2026',
     featuredIndex: '02',
   },
@@ -412,6 +472,7 @@ export const ALL_REPOSITORIES: RepoItem[] = [
     description: 'Offline-first mobile PWA for daily protein tracking, EAN/UPC barcode scanning & 42-movement exercise library.',
     highlights: 'MediaPipe Tasks Vision pose integration + Capacitor Android build.',
     repoUrl: 'https://github.com/SaiYoshitha3125/GetFit',
+    liveUrl: 'https://getfit-eight.vercel.app',
     updatedAt: 'Dec 2026',
   },
   {
@@ -423,6 +484,7 @@ export const ALL_REPOSITORIES: RepoItem[] = [
     description: 'Dark-mode local-first photo studio PWA with EXIF metadata parsing, non-destructive sliders & Android share.',
     highlights: 'Verified with Vitest, fake-indexeddb & Playwright E2E tests.',
     repoUrl: 'https://github.com/SaiYoshitha3125/LumaRoom',
+    liveUrl: 'https://lumaroom-tan.vercel.app',
     updatedAt: 'Dec 2026',
   },
   {
@@ -434,6 +496,7 @@ export const ALL_REPOSITORIES: RepoItem[] = [
     description: '100% offline to-do & reminder PWA with smart snooze caps, 14-day task decay reviews & chrono-node NLP dates.',
     highlights: 'Custom Workbox Service Worker with notification action handlers.',
     repoUrl: 'https://github.com/SaiYoshitha3125/NudgeList',
+    liveUrl: 'https://nudgelist-tawny.vercel.app',
     updatedAt: 'Dec 2026',
   },
   {
@@ -481,7 +544,7 @@ export const ALL_REPOSITORIES: RepoItem[] = [
     description: 'Previous interactive personal portfolio with scroll-linked journey track and morphing portrait animations.',
     highlights: 'Smooth Lenis scrolling & custom Framer Motion choreography.',
     repoUrl: 'https://github.com/SaiYoshitha3125/Personal-Portfolio-website',
-    liveUrl: 'https://personal-portfolio-website-chi-eight.vercel.app',
+    liveUrl: 'https://personal-portfolio-website-phi-smoky.vercel.app/',
     updatedAt: 'Mar 2026',
   },
   {

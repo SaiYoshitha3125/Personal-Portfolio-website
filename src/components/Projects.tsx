@@ -33,8 +33,8 @@ const Projects: React.FC<ProjectsProps> = ({
     target: targetRef,
   });
 
-  // Smooth horizontal track across all 7 flagship projects
-  const x = useTransform(scrollYProgress, [0, 1], ['0%', '-76%']);
+  // Smooth horizontal track across all 8 flagship projects
+  const x = useTransform(scrollYProgress, [0, 1], ['0%', '-80%']);
 
   const [selectedProject, setSelectedProject] = useState<FlagshipProject | null>(null);
   const [selectedCategory, setSelectedCategory] = useState<ArchiveFilter>('All');
@@ -73,7 +73,7 @@ const Projects: React.FC<ProjectsProps> = ({
           <div className="absolute top-20 md:top-24 left-6 md:left-8 flex items-center gap-4 uppercase text-xs md:text-sm tracking-[0.2em] opacity-60 z-20">
             <span>03</span>
             <span className="w-8 h-[1px] bg-light" />
-            <span>Selected Works (07 Flagships)</span>
+            <span>Selected Works (08 Flagships)</span>
           </div>
 
           <motion.div style={{ x }} className="flex gap-8 md:gap-14 px-[8vw] pt-10">
@@ -177,7 +177,7 @@ const Projects: React.FC<ProjectsProps> = ({
                 <span>GitHub Archive</span>
               </div>
               <h2 className="text-4xl md:text-6xl font-display uppercase tracking-tight">
-                All 23{' '}
+                All 25{' '}
                 <span className="text-outline">Repositories</span>
               </h2>
             </div>

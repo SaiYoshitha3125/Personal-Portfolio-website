@@ -57,7 +57,7 @@ const Contact: React.FC = () => {
                 Email
               </a>
             </div>
-            <p className="mt-6 md:mt-0">23 Public Repos</p>
+            <p className="mt-6 md:mt-0">25 Public Repos</p>
           </div>
         </div>
       </div>

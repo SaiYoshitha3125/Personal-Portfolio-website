@@ -21,8 +21,8 @@ const SECTIONS = [
   { label: '00 // Hero Overview', href: '#hero' },
   { label: '01 // Identity & Philosophy', href: '#about' },
   { label: '02 // Capabilities & System Blueprints', href: '#skills' },
-  { label: '03 // Selected Flagship Works (07)', href: '#projects' },
-  { label: '04 // Complete GitHub Archive (23)', href: '#archive' },
+  { label: '03 // Selected Flagship Works (08)', href: '#projects' },
+  { label: '04 // Complete GitHub Archive (25)', href: '#archive' },
   { label: '05 // Experience Journey', href: '#experience' },
   { label: '06 // Contact & Links', href: '#contact' },
 ];
@@ -97,7 +97,7 @@ const CommandPalette: React.FC<CommandPaletteProps> = ({ isOpen, onClose }) => {
                 type="text"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Jump to section, search 23 repos, or filter stack (e.g. Redis, Three.js)..."
+                placeholder="Jump to section, search 25 repos, or filter stack (e.g. Redis, Three.js)..."
                 className="w-full bg-transparent text-sm font-mono text-white placeholder:text-white/40 focus:outline-none"
               />
               <button

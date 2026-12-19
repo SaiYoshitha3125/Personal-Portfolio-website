@@ -82,9 +82,9 @@ const Hero: React.FC = () => {
             transition={{ delay: 1.85, duration: 0.8 }}
             className="flex flex-wrap items-center gap-3 text-[11px] font-mono tracking-[0.18em] text-white/60"
           >
-            <span className="text-accent font-semibold">23 REPOSITORIES</span>
+            <span className="text-accent font-semibold">25 REPOSITORIES</span>
             <span>//</span>
-            <span>5 LIVE APPS</span>
+            <span>13 LIVE APPS</span>
             <span>//</span>
             <span>FULL-STACK • AI • 3D</span>
           </motion.div>

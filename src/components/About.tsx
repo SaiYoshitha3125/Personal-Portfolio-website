@@ -61,7 +61,7 @@ const About: React.FC = () => {
           <div className="relative z-10 w-full">
             <Phrase src="I am Sai Yoshitha." />
             <Phrase src="I engineer full-stack, AI, and 3D" />
-            <Phrase src="systems across 23 repositories" />
+            <Phrase src="systems across 25 repositories" />
             <Phrase src="that bridge aesthetic craft and" />
             <Phrase src="production performance—from" />
             <Phrase src="high-concurrency Redis engines" />

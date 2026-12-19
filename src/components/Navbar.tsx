@@ -26,7 +26,7 @@ const Navbar: React.FC<NavbarProps> = ({ onOpenCommandPalette }) => {
     { name: 'Information', href: '#about' },
     { name: 'Capabilities', href: '#skills' },
     { name: 'Projects', href: '#projects' },
-    { name: 'Archive (23)', href: '#archive' },
+    { name: 'Archive (25)', href: '#archive' },
     { name: 'Experience', href: '#experience' },
     { name: 'Contact', href: '#contact' },
   ];
